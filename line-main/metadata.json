@@ -1,0 +1,5 @@
+{
+  "name": "Kefir Link Support",
+  "description": "Hybrid AI + Human Customer Support Dashboard for Kefir Link using Gemini and Supabase.",
+  "requestFramePermissions": []
+}
